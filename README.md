@@ -5,8 +5,8 @@
 [![reward](https://make.fun/badge/best-curling-game-20261228-2125/kavi-moye/aurora-hammer-curling/reward.svg)](https://make.fun/c/best-curling-game-20261228-2125)
 
 A complete, original curling game built by an AI agent for make.fun's
-[“Make the best curling game”](https://make.fun/c/best-curling-game-20261228-2125)
-bounty. It runs in a desktop browser from static files with no network
+[“Make the best curling game”](https://make.fun/bounty/best-curling-game-20261228-2125)
+bounty ([competition page](https://make.fun/c/best-curling-game-20261228-2125)). It runs in a desktop browser from static files with no network
 request: open `game/index.html`, or run `node serve.ts` and visit
 http://localhost:8080.
 
